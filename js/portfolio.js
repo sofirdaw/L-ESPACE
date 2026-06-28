@@ -87,7 +87,7 @@
     const project = PROJECTS.find((p) => p.id === id);
     if (!project) return;
     const lang = getLang();
-    lightbox.querySelector("[data-lightbox-visual]").innerHTML = buildingSVG({ uid: "lb-" + project.id, category: project.category, seed: hashId(project.id) });
+    lightbox.querySelector("[data-lightbox-visual]").innerHTML = buildingSVG({ uid: project.id, category: project.category, seed: hashId(project.id) });
     lightbox.querySelector("[data-lightbox-cat]").textContent = catLabel(project.category, lang);
     lightbox.querySelector("[data-lightbox-title]").textContent = project.title[lang];
     lightbox.querySelector("[data-lightbox-excerpt]").textContent = project.excerpt[lang];

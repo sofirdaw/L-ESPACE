@@ -5,7 +5,7 @@
 // Affiche une image de bâtiment pour le portfolio
 function buildingSVG(opts) {
   const uid = opts.uid || "default";
-  return `<img src="images/buildings/${uid}.jpg" alt="Bâtiment">`;
+  return `<img src="images/buildings/${uid}.jpg" alt="Bâtiment" loading="eager">`;
 }
 
 // Affiche une image pour les articles de blog

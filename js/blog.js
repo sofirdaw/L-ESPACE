@@ -21,17 +21,18 @@
   };
 
   // Fetch articles from API
-  async function fetchArticles() {
-    try {
-      const response = await fetch(API_URL);
-      articles = await response.json();
-      render();
-    } catch (error) {
-      console.error('Error fetching articles:', error);
-      // Fallback to static data if API fails
-      renderStatic();
-    }
-  }
+  // Commenté pour charger instantanément avec les données statiques (plus rapide)
+  // async function fetchArticles() {
+  //   try {
+  //     const response = await fetch(API_URL);
+  //     articles = await response.json();
+  //     render();
+  //   } catch (error) {
+  //     console.error('Error fetching articles:', error);
+  //     // Fallback to static data if API fails
+  //     renderStatic();
+  //   }
+  // }
 
   function cardMarkup(article) {
     const featuredImage = article.featuredImage 
@@ -93,53 +94,54 @@
   async function openArticle(id) {
     if (!modal) return;
     
-    // Try to fetch from API first
-    try {
-      const response = await fetch(`${API_URL}/${id}`);
-      const article = await response.json();
-      
-      if (article && article._id) {
-        const date = new Date(article.publishedAt || article.createdAt).toLocaleDateString('fr-FR');
-        const category = categoryMap[article.category] || article.category;
-        
-        modal.querySelector("[data-article-meta]").textContent = `${category} · ${date}`;
-        modal.querySelector("[data-article-title]").textContent = article.title;
-        
-        // Build content with images and videos
-        let contentHtml = `<p>${article.excerpt}</p>`;
-        
-        if (article.featuredImage) {
-          contentHtml += `<img src="http://localhost:5000${article.featuredImage}" alt="${article.title}" style="max-width:100%; margin: 1rem 0;">`;
-        }
-        
-        contentHtml += `<div style="margin-top: 1rem;">${article.content.replace(/\n/g, '</p><p style="margin-top: 1rem;">')}</p></div>`;
-        
-        // Add additional images
-        if (article.images && article.images.length > 0) {
-          contentHtml += '<div style="display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap;">';
-          article.images.forEach(img => {
-            contentHtml += `<img src="http://localhost:5000${img}" style="max-width: 200px; max-height: 150px; object-fit: cover;">`;
-          });
-          contentHtml += '</div>';
-        }
-        
-        // Add videos
-        if (article.videos && article.videos.length > 0) {
-          article.videos.forEach(video => {
-            contentHtml += `<video src="http://localhost:5000${video}" controls style="max-width: 100%; margin: 1rem 0;"></video>`;
-          });
-        }
-        
-        modal.querySelector("[data-article-body]").innerHTML = contentHtml;
-        modal.classList.add("is-open");
-        document.body.style.overflow = "hidden";
-        return;
-      }
-    } catch (error) {
-      console.error('Error fetching article:', error);
-    }
+    // Commenté - Utilisation directe des données statiques pour chargement instantané
+    // // Try to fetch from API first
+    // try {
+    //   const response = await fetch(`${API_URL}/${id}`);
+    //   const article = await response.json();
+    //   
+    //   if (article && article._id) {
+    //     const date = new Date(article.publishedAt || article.createdAt).toLocaleDateString('fr-FR');
+    //     const category = categoryMap[article.category] || article.category;
+    //     
+    //     modal.querySelector("[data-article-meta]").textContent = `${category} · ${date}`;
+    //     modal.querySelector("[data-article-title]").textContent = article.title;
+    //     
+    //     // Build content with images and videos
+    //     let contentHtml = `<p>${article.excerpt}</p>`;
+    //     
+    //     if (article.featuredImage) {
+    //       contentHtml += `<img src="http://localhost:5000${article.featuredImage}" alt="${article.title}" style="max-width:100%; margin: 1rem 0;">`;
+    //     }
+    //     
+    //     contentHtml += `<div style="margin-top: 1rem;">${article.content.replace(/\n/g, '</p><p style="margin-top: 1rem;">')}</p></div>`;
+    //     
+    //     // Add additional images
+    //     if (article.images && article.images.length > 0) {
+    //       contentHtml += '<div style="display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap;">';
+    //       article.images.forEach(img => {
+    //         contentHtml += `<img src="http://localhost:5000${img}" style="max-width: 200px; max-height: 150px; object-fit: cover;">`;
+    //       });
+    //       contentHtml += '</div>';
+    //     }
+    //     
+    //     // Add videos
+    //     if (article.videos && article.videos.length > 0) {
+    //       article.videos.forEach(video => {
+    //         contentHtml += `<video src="http://localhost:5000${video}" controls style="max-width: 100%; margin: 1rem 0;"></video>`;
+    //       });
+    //     }
+    //     
+    //     modal.querySelector("[data-article-body]").innerHTML = contentHtml;
+    //     modal.classList.add("is-open");
+    //     document.body.style.overflow = "hidden";
+    //     return;
+    //   }
+    // } catch (error) {
+    //   console.error('Error fetching article:', error);
+    // }
     
-    // Fallback to static data
+    // Utilisation directe des données statiques (chargement instantané)
     const post = BLOG_POSTS.find((p) => p.id === id);
     if (post) {
       const lang = getLang();
@@ -175,6 +177,6 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeArticle(); });
   }
 
-  // Initialize
-  fetchArticles();
+  // Initialize - Utilisation directe des données statiques pour chargement instantané
+  renderStatic();
 })();

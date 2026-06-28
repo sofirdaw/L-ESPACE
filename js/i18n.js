@@ -40,6 +40,7 @@ const DICT = {
   "footer.legal": { fr: "Mentions légales", en: "Legal notice" },
   "footer.privacy": { fr: "Politique de confidentialité", en: "Privacy policy" },
   "footer.rights": { fr: "Tous droits réservés.", en: "All rights reserved." },
+  "footer.developer": { fr: "Développé par August", en: "Developed by August" },
 
   /* ----- Accueil / Hero ----- */
   "home.eyebrow":   { fr: "Architecture & BTP", en: "Architecture & Construction" },

@@ -144,7 +144,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-current-year>2026</span> L'ESPACE. <span data-i18n="footer.rights">Tous droits réservés.</span></span>
+      <span>© <span data-current-year>2026</span> L'ESPACE. <span data-i18n="footer.rights">Tous droits réservés.</span> · <a href="https://august.dev" target="_blank" rel="noopener" data-i18n="footer.developer">Développé par August</a></span>
       <span><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a> · <a href="politique-confidentialite.html" data-i18n="footer.privacy">Politique de confidentialité</a></span>
     </div>
   </div>
@@ -152,12 +152,15 @@
 
 <button class="back-to-top" aria-label="Retour en haut">↑</button>
 
+<!-- Scripts critiques - chargement prioritaire -->
 <script src="js/illustrations.js"></script>
 <script src="js/data.js"></script>
 <script src="js/i18n.js"></script>
-<script src="js/portfolio.js"></script>
-<script src="js/cookies.js"></script>
-<script src="js/newsletter.js"></script>
-<script src="js/main.js"></script>
+
+<!-- Scripts non-critiques - chargement différé -->
+<script defer src="js/portfolio.js"></script>
+<script defer src="js/cookies.js"></script>
+<script defer src="js/newsletter.js"></script>
+<script defer src="js/main.js"></script>
 </body>
 </html>

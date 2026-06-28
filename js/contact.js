@@ -24,12 +24,23 @@
   let submitController = null;
 
   // Vérifier si le formulaire vient d'être soumis avec succès
-  if (sessionStorage.getItem('formSubmitted') === 'true') {
+  // Via sessionStorage ou paramètre URL de Formspree
+  const urlParams = new URLSearchParams(window.location.search);
+  const formspreeSuccess = urlParams.get('success') === 'true' || 
+                          urlParams.get('formspree') === 'success' ||
+                          window.location.hash === '#success';
+  
+  if (sessionStorage.getItem('formSubmitted') === 'true' || formspreeSuccess) {
     form.reset();
     form.querySelectorAll(".field.has-error").forEach((f) => f.classList.remove("has-error"));
     form.hidden = true;
     if (successPanel) successPanel.classList.add("is-visible");
     sessionStorage.removeItem('formSubmitted');
+    
+    // Nettoyer l'URL pour enlever les paramètres de succès
+    if (formspreeSuccess) {
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
   }
 
   // Fonction pour afficher les notifications toast
@@ -191,20 +202,23 @@
     })
     .catch(error => {
       clearTimeout(timeoutId);
-      sessionStorage.removeItem('formSubmitted');
       
       console.error('Error:', error);
       
       if (error.name === 'AbortError') {
+        sessionStorage.removeItem('formSubmitted');
         showToast(getLang() === "en" ? "Request timeout. Please try again." : "Délai d'attente dépassé. Veuillez réessayer.");
       } else if (error.message === 'TOO_MANY_REQUESTS') {
+        sessionStorage.removeItem('formSubmitted');
         showToast(getLang() === "en" ? "Too many requests. Please try again later." : "Trop de requêtes. Veuillez réessayer plus tard.");
       } else if (error.message === 'HTTP_403') {
         // Erreur CORS - fallback vers soumission native
+        // NE PAS nettoyer sessionStorage pour afficher le message au retour
         console.log('CORS error - fallback vers soumission native');
         form.submit();
       } else {
         // Autres erreurs - fallback vers soumission native
+        // NE PAS nettoyer sessionStorage pour afficher le message au retour
         console.log('Fallback vers soumission native');
         form.submit();
       }

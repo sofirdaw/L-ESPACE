@@ -54,15 +54,15 @@
           <div class="slider-wrapper" style="opacity: 0.3;">
             <!-- Slide 1 -->
             <div class="slide active">
-              <img src="images/slider/1.png" alt="Projet 1">
+              <img src="images/slider/1.png" alt="Projet 1" loading="eager" fetchpriority="high">
             </div>
             <!-- Slide 2 -->
             <div class="slide">
-              <img src="images/slider/2_1.png" alt="Projet 2">
+              <img src="images/slider/2_1.png" alt="Projet 2" loading="lazy">
             </div>
             <!-- Slide 3 -->
             <div class="slide">
-              <img src="images/slider/3.png" alt="Projet 3">
+              <img src="images/slider/3.png" alt="Projet 3" loading="lazy">
             </div>
           </div>
         </div>
@@ -104,7 +104,7 @@
             <div id="intro-figure-svg">
             </div>
             <div class="intro-figure-badge">
-              <img src="images/buildings/bougainvillier.jpg" alt="image">
+              <img src="images/buildings/bougainvillier.jpg" alt="image" loading="lazy">
               <strong data-i18n="intro.badge.num">12 ans</strong><span data-i18n="intro.badge.label">D'expertise</span>
             </div>
             <div class="texte-simple">
@@ -343,8 +343,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-current-year>2026</span> L'ESPACE. <span data-i18n="footer.rights">Tous droits
-            réservés.</span></span>
+        <span>© <span data-current-year>2026</span> L'ESPACE. <span data-i18n="footer.rights">Tous droits réservés.</span> · <a href="https://august.dev" target="_blank" rel="noopener" data-i18n="footer.developer">Développé par August</a></span>
         <span><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a> · <a href="politique-confidentialite.html"
             data-i18n="footer.privacy">Politique de confidentialité</a></span>
       </div>
@@ -353,15 +352,19 @@
 
   <button class="back-to-top" aria-label="Retour en haut">↑</button>
 
+  <!-- Scripts critiques - chargement prioritaire -->
   <script src="js/illustrations.js"></script>
   <script src="js/data.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/slider.js"></script>
-  <script src="js/portfolio.js"></script>
-  <script src="js/testimonials.js"></script>
-  <script src="js/cookies.js"></script>
-  <script src="js/newsletter.js"></script>
-  <script src="js/main.js"></script>
+  
+  <!-- Scripts non-critiques - chargement différé -->
+  <script defer src="js/portfolio.js"></script>
+  <script defer src="js/testimonials.js"></script>
+  <script defer src="js/cookies.js"></script>
+  <script defer src="js/newsletter.js"></script>
+  <script defer src="js/main.js"></script>
+  
   <script>
     document.getElementById('intro-figure-svg').innerHTML = buildingSVG({ uid: 'intro', category: 'residential', seed: 42 });
   </script>
