@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'ESPACE — Architecture & BTP à Ouagadougou</title>
+  <meta name="description"
+    content="L'ESPACE, cabinet d'architecture et entreprise de BTP à Ouagadougou : conception architecturale, suivi de chantier et construction au Burkina Faso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">LS</span>
+        <span>L'ESPACE<br><small data-i18n="brand.tagline">Architecture &amp; BTP</small></span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <div class="nav-links">
+          <a href="index.html" data-page="home" data-i18n="nav.home">Accueil</a>
+          <a href="about.html" data-page="about" data-i18n="nav.about">À propos</a>
+          <a href="services.html" data-page="services" data-i18n="nav.services">Services</a>
+          <a href="portfolio.html" data-page="portfolio" data-i18n="nav.portfolio">Réalisations</a>
+          <a href="blog.html" data-page="blog" data-i18n="nav.blog">Actualités</a>
+          <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact</a>
+          <a href="contact.html" class="btn btn-primary" data-i18n="nav.cta">Demander un devis</a>
+        </div>
+        <div class="lang-switch">
+          <button data-lang="fr" type="button">FR</button><span class="lang-divider">/</span><button data-lang="en"
+            type="button">EN</button>
+        </div>
+        <a href="contact.html" class="btn btn-primary nav-cta-desktop" data-i18n="nav.cta">Demander un devis</a>
+        <button class="nav-toggle" aria-label="Ouvrir le menu"
+          aria-expanded="false"><span></span><span></span><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <!-- Diaporama en arrière-plan -->
+      <div class="hero-slider">
+        <div class="slider-container">
+          <div class="slider-wrapper" style="opacity: 0.3;">
+            <!-- Slide 1 -->
+            <div class="slide active">
+              <img src="images/slider/1.png" alt="Projet 1">
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+              <img src="images/slider/2_1.png" alt="Projet 2">
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+              <img src="images/slider/3.png" alt="Projet 3">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenu hero par-dessus le diaporama -->
+      <svg class="hero-pattern pattern-screen" preserveAspectRatio="none"></svg>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow eyebrow--light" data-i18n="home.eyebrow">Architecture &amp; BTP</span>
+            <h1 data-i18n-html="home.h1">spécialisé dans le domaine de<em>l'architecture</em> et de l'aménagement</h1>
+            <p class="hero-lead" data-i18n="home.lead">L'ESPACE accompagne les maîtres d'ouvrage dans les projets de
+              construction, et d'aménagement depuis la programmation, la conception jusqu'au suivi des travaux</p>
+            <div class="hero-cta">
+              <a href="contact.html" class="btn btn-primary" data-i18n="home.cta.quote">Demander un devis</a>
+              <a href="portfolio.html" class="btn btn-outline--light" data-i18n="home.cta.work">Voir nos
+                réalisations</a>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong data-i18n="home.stat1.num">80+</strong><span
+                data-i18n="home.stat1.label">Projets livrés</span></div>
+            <div class="hero-stat"><strong data-i18n="home.stat2.num">12 ans</strong><span
+                data-i18n="home.stat2.label">D'expertise terrain</span></div>
+            <div class="hero-stat"><strong data-i18n="home.stat3.num">98%</strong><span
+                data-i18n="home.stat3.label">Clients satisfaits</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll"><span data-i18n="home.scroll"></span><i></i></div>
+    </section>
+
+    <!-- ===== INTRO / À PROPOS RÉSUMÉ ===== -->
+    <section>
+      <div class="container intro-grid">
+        <div data-reveal>
+          <div class="intro-figure">
+            <div id="intro-figure-svg">
+            </div>
+            <div class="intro-figure-badge">
+              <img src="images/buildings/bougainvillier.jpg" alt="image">
+              <strong data-i18n="intro.badge.num">12 ans</strong><span data-i18n="intro.badge.label">D'expertise</span>
+            </div>
+            <div class="texte-simple">
+              <h3 class="texte">Notre mission</h3>
+            </div>
+          </div>
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <span class="eyebrow" data-i18n="intro.eyebrow">Notre cabinet</span>
+          <h2 data-i18n="intro.h2">Agence d'architecture qui regroupe une équipe pluridisciplinaire de professionnels du
+            bâtiment</h2>
+          <p class="lead" data-i18n="intro.lead" style="margin-top:1.2rem; max-width:none;">Depuis Ouagadougou, Le
+            Bureau d'Etude L'ESPACE conçoit et réalise des bâtiments résidentiels, commerciaux et institutionnels qui
+            conjuguent élégance contemporaine, performance et savoir-faire. Chaque projet est suivi de bout en bout,
+            jusqu'a l'achevement.</p>
+          <div class="intro-points">
+            <div class="intro-point"><span class="num">01</span>
+              <div>
+                <h4 data-i18n="intro.point1.h">Conception sur mesure</h4>
+                <p data-i18n="intro.point1.p">Des plans pensés pour votre terrain, votre budget et votre mode de vie.
+                </p>
+              </div>
+            </div>
+            <div class="intro-point"><span class="num">02</span>
+              <div>
+                <h4 data-i18n="intro.point2.h">Suivi de chantier rigoureux</h4>
+                <p data-i18n="intro.point2.p">Une présence constante sur site pour garantir délais, qualité et sécurité.
+                </p>
+              </div>
+            </div>
+            <div class="intro-point"><span class="num">03</span>
+              <div>
+                <h4 data-i18n="intro.point3.h">Construction &amp; </h4>
+                <p data-i18n="intro.point3.p">Conception ultra personnalisé à vos besoins .</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESSUS / SERVICES ===== -->
+    <section class="section--beige">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow" data-i18n="process.eyebrow">Nos services</span>
+          <h2 data-i18n="process.h2">Du plan jusqu'a la finition</h2>
+          <p class="lead" style="margin-inline:auto;" data-i18n="process.lead">Trois métiers, un seul interlocuteur :
+            nous maîtrisons l'ensemble de la chaîne de valeur du bâtiment.</p>
+        </div>
+        <div class="process-list" data-reveal>
+          <div class="process-item">
+            <span class="process-num">01</span>
+            <div>
+              <h3 data-i18n="process1.h">Conception architecturale</h3>
+            </div>
+            <div class="desc-col">
+              <p data-i18n="process1.p">Études de faisabilité, plans, permis de construire, modélisation 3D et choix des
+                matériaux — une conception qui anticipe chaque contrainte du terrain et du climat.</p>
+              <div class="tags">
+                <span data-i18n="process1.t1">Esquisse</span><span data-i18n="process1.t2">Permis de
+                  construire</span><span data-i18n="process1.t3">Modélisation 3D</span><span
+                  data-i18n="process1.t4">Choix des matériaux</span>
+              </div>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">02</span>
+            <div>
+              <h3 data-i18n="process2.h">Suivi de chantier</h3>
+            </div>
+            <div class="desc-col">
+              <p data-i18n="process2.p">Coordination des corps de métier, contrôle qualité, respect du planning et du
+                budget : notre maîtrise d'œuvre sécurise chaque étape jusqu'à la réception des travaux.</p>
+              <div class="tags">
+                <span data-i18n="process2.t1">Coordination</span><span data-i18n="process2.t2">Contrôle
+                  qualité</span><span data-i18n="process2.t3">Planning &amp; budget</span><span
+                  data-i18n="process2.t4">Réception des travaux</span>
+              </div>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">03</span>
+            <div>
+              <h3 data-i18n="process3.h">BTP &amp; exécution</h3>
+            </div>
+            <div class="desc-col">
+              <p data-i18n="process3.p">Gros œuvre, second œuvre, voiries et réseaux divers : nos équipes et partenaires
+                exécutent vos projets avec des standards de qualité exigeants.</p>
+              <div class="tags">
+                <span data-i18n="process3.t1">Gros œuvre</span><span data-i18n="process3.t2">Second œuvre</span><span
+                  data-i18n="process3.t3">VRD</span><span data-i18n="process3.t4">Finitions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:2.6rem;">
+          <a href="services.html" class="btn-text" data-i18n="common.viewproject" data-i18n-key="services">Voir le
+            détail des services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO PREVIEW ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-i18n="portfolio.eyebrow">Réalisations</span>
+          <h2 data-i18n="portfolio.h2">Des projets faites sur mesure</h2>
+          <p class="lead" data-i18n="portfolio.lead">Un aperçu de nos constructions résidentielles, commerciales et
+            institutionnelles à travers le Burkina Faso.</p>
+        </div>
+        <div class="portfolio-grid" data-portfolio-grid data-limit="3"></div>
+        <div style="text-align:center; margin-top:2.6rem;">
+          <a href="portfolio.html" class="btn btn-outline" data-i18n="common.allprojects">Voir toutes les
+            réalisations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TÉMOIGNAGES ===== -->
+    <section class="section--dark">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow eyebrow--light" data-i18n="testimonials.eyebrow">Témoignages</span>
+          <h2 data-i18n="testimonials.h2">Ils nous font confiance</h2>
+        </div>
+        <div class="testimonial-slider" data-testimonial-slider>
+          <div data-testimonial-slides></div>
+          <div class="slider-controls">
+            <button class="slider-arrow" data-testimonial-prev aria-label="Précédent">←</button>
+            <div class="slider-dots" data-testimonial-dots></div>
+            <button class="slider-arrow" data-testimonial-next aria-label="Suivant">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BAND ===== -->
+    <section>
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 data-i18n="ctaband.h">Construisons ensemble</h2>
+            <p class="muted" style="color:var(--text-on-dark-muted); margin-top:.6rem;" data-i18n="ctaband.p">Une idée,
+              un terrain, un projet ? Parlons-en dès aujourd'hui.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary" data-i18n="ctaband.btn">Demander un devis</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== LIGHTBOX PORTFOLIO ===== -->
+  <div class="lightbox" data-lightbox>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" data-lightbox-close aria-label="Fermer">&times;</button>
+      <div class="lightbox-visual" data-lightbox-visual></div>
+      <div class="lightbox-body">
+        <span class="cat" data-lightbox-cat
+          style="color:var(--gold-700); font-size:.74rem; letter-spacing:.1em; text-transform:uppercase; font-weight:700;"></span>
+        <h3 data-lightbox-title style="margin-top:.5rem;"></h3>
+        <p class="muted" data-lightbox-excerpt style="margin-top:.8rem;"></p>
+        <dl class="lightbox-meta">
+          <div>
+            <dt data-i18n="common.location">Lieu</dt>
+            <dd data-lightbox-location></dd>
+          </div>
+          <div>
+            <dt data-i18n="common.year">Année</dt>
+            <dd data-lightbox-year></dd>
+          </div>
+          <div>
+            <dt data-i18n="common.surface">Surface</dt>
+            <dd data-lightbox-surface></dd>
+          </div>
+          <div>
+            <dt data-i18n="common.category">Catégorie</dt>
+            <dd data-lightbox-category></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark">LS</span>
+            <span>L'ESPACE<br><small data-i18n="brand.tagline">Architecture &amp; BTP</small></span>
+          </div>
+          <p data-i18n="footer.about">Cabinet d'architecture et entreprise de BTP basé à Ouagadougou, dédié à une
+            construction durable, élégante et ancrée dans son territoire.</p>
+          <form class="newsletter-row" data-newsletter-form action="https://formspree.io/f/xwvdbwdr" method="POST">
+            <input type="email" name="email" required data-i18n-placeholder="footer.newsletter.placeholder"
+              placeholder="Votre adresse e-mail">
+            <button type="submit" data-i18n="footer.newsletter.btn">S'abonner</button>
+          </form>
+          <p class="newsletter-msg" data-i18n="footer.newsletter.success">Merci, votre inscription est confirmée.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.links.title">Liens rapides</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Réalisations</a></li>
+            <li><a href="blog.html" data-i18n="nav.blog">Actualités</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.services.title">Services</h4>
+          <ul>
+            <li><a href="services.html#conception" data-i18n="services.s1.h">Donner forme à votre projet</a></li>
+            <li><a href="services.html#suivi" data-i18n="services.s2.h">Sécuriser chaque étape du chantier</a></li>
+            <li><a href="services.html#btp" data-i18n="services.s3.h">Construire avec des standards exigeants</a></li>
+            <li><a href="contact.html" data-i18n="nav.cta">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact.title">Contact</h4>
+          <ul>
+            <li data-i18n="contact.info.address.value">Secteur 23, Ouagadougou, Burkina Faso</li>
+            <li>+226 00 00 00 00</li>
+            <li>contact@lespace.bf</li>
+          </ul>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year>2026</span> L'ESPACE. <span data-i18n="footer.rights">Tous droits
+            réservés.</span></span>
+        <span><a href="mentions-legales.html" data-i18n="footer.legal">Mentions légales</a> · <a href="politique-confidentialite.html"
+            data-i18n="footer.privacy">Politique de confidentialité</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Retour en haut">↑</button>
+
+  <script src="js/illustrations.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/newsletter.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('intro-figure-svg').innerHTML = buildingSVG({ uid: 'intro', category: 'residential', seed: 42 });
+  </script>
+</body>
+
+</html>
