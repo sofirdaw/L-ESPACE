@@ -482,6 +482,8 @@ em, .italic { font-family: var(--ff-display); font-style: italic; font-weight: 5
   display: none; text-align: center; padding: 3rem 1.5rem;
 }
 .form-success.is-visible { display: block; }
+html.quote-form-success [data-quote-form] { display: none !important; }
+html.quote-form-success [data-form-success] { display: block !important; }
 .form-success .ico { width: 56px; height: 56px; margin-inline: auto; color: var(--gold-500); margin-bottom: 1.2rem; }
 
 .contact-info-list { display: grid; gap: 1.4rem; margin-top: 2rem; }

@@ -9,6 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>
+(function () {
+  var search = window.location.search;
+  var hash = window.location.hash;
+  if (/[?&]formspree=success(?:&|$)/.test(search) || /[?&]sent=1(?:&|$)/.test(search) || hash === "#success") {
+    document.documentElement.classList.add("quote-form-success");
+  }
+})();
+</script>
 </head>
 <body data-page="contact">
 
@@ -57,7 +66,7 @@
 
         <form data-quote-form novalidate action="https://formspree.io/f/xpqgroqo" method="POST">
           <input type="hidden" name="_subject" value="Demande de devis - L'ESPACE">
-          <input type="hidden" name="_next" value="contact.html?formspree=success">
+          <input type="hidden" name="_next" value="">
           <div class="form-grid">
             <div class="field">
               <label data-i18n="form.name.label">Nom complet <span class="req">*</span></label>
