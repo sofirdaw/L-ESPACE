@@ -9,9 +9,14 @@
   const COOKIE_CONSENT_KEY = 'cookie_consent';
   const COOKIE_PREFERENCES_KEY = 'cookie_preferences';
 
-  // Vérifier si le consentement a déjà été donné
-  function hasConsent() {
-    return localStorage.getItem(COOKIE_CONSENT_KEY) === 'accepted';
+  // Vérifier si l'utilisateur a déjà fait un choix (accepter ou refuser)
+  function hasUserChosen() {
+    const consent = localStorage.getItem(COOKIE_CONSENT_KEY);
+    return consent === "accepted" || consent === "rejected";
+  }
+
+  function isHomePage() {
+    return document.body && document.body.dataset.page === "home";
   }
 
   // Sauvegarder le consentement
@@ -140,12 +145,10 @@
     });
   }
 
-  // Initialiser
+  // Initialiser (bannière uniquement sur la page d'accueil)
   function init() {
-    if (!hasConsent()) {
-      // Attendre un peu avant d'afficher la bannière
-      setTimeout(createBanner, 1000);
-    }
+    if (!isHomePage() || hasUserChosen()) return;
+    setTimeout(createBanner, 1000);
   }
 
   // Lancer au chargement de la page
